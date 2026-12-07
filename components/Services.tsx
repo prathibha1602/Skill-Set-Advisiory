@@ -3,7 +3,7 @@ import ServiceCard from "./ServiceCard";
 import { services } from "@/data/services";
 
 export default function Services() {
-  const featuredServices = services.slice(0, 6);
+  const featuredServices = services.filter((service) => service.popular);
 
   return (
     <section id="services" className="section-padding bg-[#fffdf8]">
@@ -14,7 +14,7 @@ export default function Services() {
             What We Do
           </span>
 
-          <h2 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#173f35] sm:text-5xl">
+          <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-[#173f35] sm:text-4xl lg:text-5xl">
             Everything your business needs,
             <br className="hidden sm:block" />
             <span className="text-[#6f8f83]">
@@ -28,7 +28,7 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {featuredServices.map((service) => (
             <ServiceCard
               key={service.slug}
@@ -40,7 +40,7 @@ export default function Services() {
         <div className="mt-10 text-center">
           <Link
             href="/services"
-            className="inline-flex rounded-full border border-[#173f35]/20 bg-[#fffdf8] px-6 py-3.5 text-sm font-semibold text-[#173f35] hover:border-[#173f35]/40"
+            className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#173f35]/20 bg-[#fffdf8] px-5 py-3 text-sm font-semibold text-[#173f35] hover:border-[#173f35]/40 sm:px-6 sm:py-3.5"
           >
             View All Services
           </Link>

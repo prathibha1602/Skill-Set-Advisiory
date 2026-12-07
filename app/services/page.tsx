@@ -6,18 +6,9 @@ import { Search, SlidersHorizontal } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ServiceCard from "@/components/ServiceCard";
-import { services } from "@/data/services";
+import { serviceCategories, services } from "@/data/services";
 
-const categories = [
-  "All",
-  "Business",
-  "Tax & GST",
-  "Taxation",
-  "Accounting",
-  "Compliance",
-  "Legal & IP",
-  "Advisory",
-];
+const categories = ["All", ...serviceCategories];
 
 export default function ServicesPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -50,20 +41,20 @@ export default function ServicesPage() {
         <section className="relative overflow-hidden border-b border-[#ddd8ce]">
           <div className="absolute -right-32 -top-32 h-80 w-80 rounded-full bg-[#c9a45c]/10 blur-3xl" />
 
-          <div className="container-custom relative py-24 sm:py-28">
+          <div className="container-custom relative py-16 sm:py-24 lg:py-28">
             <div className="max-w-3xl">
               <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#c47a5a]">
                 Our Services
               </span>
 
-              <h1 className="mt-5 text-5xl font-semibold tracking-[-0.04em] text-[#173f35] sm:text-6xl">
+              <h1 className="mt-5 text-3xl font-semibold leading-tight tracking-[-0.04em] text-[#173f35] sm:text-4xl lg:text-6xl">
                 Professional support for
                 <span className="text-[#6f8f83]">
                   {" "}every stage.
                 </span>
               </h1>
 
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-[#68736f]">
+              <p className="mt-5 max-w-2xl text-base leading-7 text-[#68736f] sm:mt-6 sm:text-lg sm:leading-8">
                 From starting your business to managing taxation,
                 accounting, compliance and growth, find the support
                 you need in one place.
@@ -73,7 +64,7 @@ export default function ServicesPage() {
         </section>
 
         {/* Filters */}
-        <section className="sticky top-[78px] z-30 border-b border-[#ddd8ce] bg-[#f8f5ef]/95 py-5 backdrop-blur-xl">
+        <section className="sticky top-[78px] z-30 border-b border-[#ddd8ce] bg-[#f8f5ef]/95 py-4 backdrop-blur-xl sm:py-5">
           <div className="container-custom">
 
             <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
@@ -132,7 +123,7 @@ export default function ServicesPage() {
             </div>
 
             {filteredServices.length > 0 ? (
-              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
                 {filteredServices.map((service) => (
                   <ServiceCard
                     key={service.slug}

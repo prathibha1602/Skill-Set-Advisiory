@@ -36,21 +36,21 @@ export default function WhyUs() {
   return (
     <section id="about" className="section-padding bg-[#f8f5ef]">
       <div className="container-custom">
-        <div className="grid items-center gap-16 lg:grid-cols-[.9fr_1.1fr]">
+        <div className="grid items-center gap-10 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
 
           <div>
             <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#c47a5a]">
               Why Skillset
             </span>
 
-            <h2 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#173f35] sm:text-5xl">
+            <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-[#173f35] sm:text-4xl lg:text-5xl">
               Business advice that feels
               <span className="text-[#6f8f83]">
                 {" "}human.
               </span>
             </h2>
 
-            <p className="mt-6 max-w-lg leading-8 text-[#68736f]">
+            <p className="mt-5 max-w-lg text-base leading-7 text-[#68736f] sm:mt-6 sm:leading-8">
               We believe professional advisory should not feel complicated.
               Skillset Advisory brings services, people and progress together
               so you always know what is happening.
@@ -58,7 +58,7 @@ export default function WhyUs() {
 
             <a
               href="#contact"
-              className="mt-8 inline-flex rounded-full bg-[#173f35] px-6 py-3.5 font-semibold text-white hover:bg-[#102f28]"
+              className="mt-7 inline-flex min-h-11 items-center justify-center rounded-full bg-[#173f35] px-5 py-3 text-sm font-semibold text-white hover:bg-[#102f28] sm:mt-8 sm:px-6 sm:py-3.5 sm:text-base"
             >
               Talk to an Advisor
             </a>
@@ -71,7 +71,7 @@ export default function WhyUs() {
               return (
                 <div
                   key={feature.title}
-                  className="rounded-3xl border border-[#ddd8ce] bg-[#fffdf8] p-7"
+                  className="rounded-3xl border border-[#ddd8ce] bg-[#fffdf8] p-5 sm:p-7"
                 >
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#6f8f83]/10 text-[#173f35]">
                     <Icon size={21} />

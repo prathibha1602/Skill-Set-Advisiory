@@ -6,7 +6,6 @@ import {
   Check,
   Clock3,
   FileCheck2,
-  MessageCircle,
   ShieldCheck,
 } from "lucide-react";
 
@@ -45,7 +44,7 @@ export default async function ServiceDetailsPage({
 
         {/* Hero */}
         <section className="border-b border-[#ddd8ce]">
-          <div className="container-custom py-12 sm:py-16">
+          <div className="container-custom py-10 sm:py-16">
 
             <Link
               href="/services"
@@ -55,25 +54,25 @@ export default async function ServiceDetailsPage({
               All Services
             </Link>
 
-            <div className="mt-12 grid gap-12 lg:grid-cols-[1fr_380px]">
+            <div className="mt-8 grid gap-8 sm:mt-12 sm:gap-10 lg:grid-cols-[1fr_380px] lg:gap-12">
 
               <div>
                 <span className="rounded-full bg-[#c47a5a]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-[#c47a5a]">
                   {service.category}
                 </span>
 
-                <h1 className="mt-6 max-w-3xl text-5xl font-semibold tracking-[-0.04em] text-[#173f35] sm:text-6xl">
+                <h1 className="mt-5 max-w-3xl text-3xl font-semibold leading-tight tracking-[-0.04em] text-[#173f35] sm:mt-6 sm:text-4xl lg:text-6xl">
                   {service.title}
                 </h1>
 
-                <p className="mt-6 max-w-2xl text-lg leading-8 text-[#68736f]">
+                <p className="mt-5 max-w-2xl text-base leading-7 text-[#68736f] sm:mt-6 sm:text-lg sm:leading-8">
                   {service.description}
                 </p>
 
-                <div className="mt-8 flex flex-wrap gap-3">
+                <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
                   <Link
                     href="/login"
-                    className="inline-flex items-center gap-2 rounded-full bg-[#173f35] px-6 py-3.5 font-semibold text-white hover:bg-[#102f28]"
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#173f35] px-5 py-3 text-sm font-semibold text-white hover:bg-[#102f28] sm:px-6 sm:py-3.5 sm:text-base"
                   >
                     Get Started
                     <ArrowRight size={17} />
@@ -81,7 +80,7 @@ export default async function ServiceDetailsPage({
 
                   <Link
                     href="/#appointment"
-                    className="inline-flex items-center gap-2 rounded-full border border-[#173f35]/20 bg-[#fffdf8] px-6 py-3.5 font-semibold text-[#173f35] hover:border-[#173f35]/40"
+                    className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[#173f35]/20 bg-[#fffdf8] px-5 py-3 text-sm font-semibold text-[#173f35] hover:border-[#173f35]/40 sm:px-6 sm:py-3.5 sm:text-base"
                   >
                     Book Consultation
                   </Link>
@@ -89,16 +88,16 @@ export default async function ServiceDetailsPage({
               </div>
 
               {/* Price card */}
-              <div className="h-fit rounded-[28px] bg-[#173f35] p-7 text-white shadow-xl shadow-[#173f35]/10">
+              <div className="h-fit rounded-3xl bg-[#173f35] p-5 text-white shadow-xl shadow-[#173f35]/10 sm:rounded-[28px] sm:p-7">
                 <p className="text-sm text-white/60">
                   Starting from
                 </p>
 
-                <p className="mt-2 text-4xl font-semibold">
+                <p className="mt-2 text-3xl font-semibold sm:text-4xl">
                   {service.startingPrice}
                 </p>
 
-                <div className="my-7 h-px bg-white/10" />
+                <div className="my-5 h-px bg-white/10 sm:my-7" />
 
                 <div className="flex items-center gap-3">
                   <Clock3
@@ -137,14 +136,14 @@ export default async function ServiceDetailsPage({
         <section className="section-padding">
           <div className="container-custom">
 
-            <div className="grid gap-16 lg:grid-cols-[.8fr_1.2fr]">
+            <div className="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
 
               <div>
                 <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#c47a5a]">
                   Why Choose This Service
                 </span>
 
-                <h2 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-[#173f35]">
+                <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-[#173f35] sm:text-4xl">
                   What you get
                 </h2>
               </div>
@@ -174,14 +173,14 @@ export default async function ServiceDetailsPage({
         <section className="section-padding bg-[#fffdf8]">
           <div className="container-custom">
 
-            <div className="grid gap-16 lg:grid-cols-[1fr_1fr]">
+            <div className="grid gap-8 lg:grid-cols-[1fr_1fr] lg:gap-16">
 
               <div>
                 <span className="text-sm font-semibold uppercase tracking-[0.2em] text-[#c47a5a]">
                   Requirements
                 </span>
 
-                <h2 className="mt-4 text-4xl font-semibold text-[#173f35]">
+                <h2 className="mt-4 text-3xl font-semibold text-[#173f35] sm:text-4xl">
                   Documents you may need
                 </h2>
 
@@ -192,7 +191,7 @@ export default async function ServiceDetailsPage({
                 </p>
               </div>
 
-              <div className="rounded-[28px] border border-[#ddd8ce] bg-[#f8f5ef] p-7">
+              <div className="rounded-3xl border border-[#ddd8ce] bg-[#f8f5ef] p-5 sm:rounded-[28px] sm:p-7">
                 <div className="mb-6 flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#173f35] text-white">
                     <FileCheck2 size={20} />
@@ -241,14 +240,14 @@ export default async function ServiceDetailsPage({
                 Our Process
               </span>
 
-              <h2 className="mt-4 text-4xl font-semibold text-white sm:text-5xl">
+              <h2 className="mt-4 text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
                 A clear path from
                 <br />
                 request to completion.
               </h2>
             </div>
 
-            <div className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-10 grid gap-4 sm:mt-14 md:grid-cols-2 lg:grid-cols-5">
               {service.process.map((step, index) => (
                 <div
                   key={step.title}
@@ -281,12 +280,12 @@ export default async function ServiceDetailsPage({
                 FAQ
               </span>
 
-              <h2 className="mt-4 text-4xl font-semibold text-[#173f35]">
+              <h2 className="mt-4 text-3xl font-semibold text-[#173f35] sm:text-4xl">
                 Frequently asked questions
               </h2>
             </div>
 
-            <div className="mx-auto mt-12 max-w-3xl space-y-3">
+            <div className="mx-auto mt-8 max-w-3xl space-y-3 sm:mt-12">
               {service.faqs.map((faq) => (
                 <details
                   key={faq.question}
@@ -313,9 +312,9 @@ export default async function ServiceDetailsPage({
         </section>
 
         {/* Bottom CTA */}
-        <section className="px-5 pb-20">
+        <section className="pb-14 sm:pb-20">
           <div className="container-custom">
-            <div className="overflow-hidden rounded-[32px] bg-[#c47a5a] px-7 py-14 sm:px-14">
+            <div className="overflow-hidden rounded-3xl bg-[#c47a5a] px-5 py-10 sm:rounded-[32px] sm:px-10 sm:py-14 lg:px-14">
 
               <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
 
@@ -324,11 +323,11 @@ export default async function ServiceDetailsPage({
                     Ready to get started?
                   </p>
 
-                  <h2 className="mt-3 text-3xl font-semibold text-white sm:text-4xl">
+                  <h2 className="mt-3 text-2xl font-semibold text-white sm:text-3xl lg:text-4xl">
                     Let&apos;s take care of your {service.title.toLowerCase()}.
                   </h2>
 
-                  <p className="mt-3 text-white/75">
+                  <p className="mt-3 text-base leading-7 text-white/75">
                     Submit your requirement and our team will guide you
                     through the next steps.
                   </p>
@@ -336,7 +335,7 @@ export default async function ServiceDetailsPage({
 
                 <Link
                   href="/login"
-                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#fffdf8] px-7 py-4 font-semibold text-[#173f35] hover:bg-white"
+                  className="inline-flex min-h-11 w-full shrink-0 items-center justify-center gap-2 rounded-full bg-[#fffdf8] px-5 py-3 text-sm font-semibold text-[#173f35] hover:bg-white sm:w-auto sm:px-7 sm:py-4 sm:text-base"
                 >
                   Get Started
                   <ArrowRight size={18} />

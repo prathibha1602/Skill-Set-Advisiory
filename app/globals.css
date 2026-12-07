@@ -39,7 +39,7 @@ a {
 }
 
 .container-custom {
-  width: min(1180px, calc(100% - 40px));
+  width: min(1180px, calc(100% - 32px));
   margin-inline: auto;
 }
 
@@ -47,9 +47,15 @@ a {
   padding: 100px 0;
 }
 
+@media (min-width: 640px) {
+  .container-custom {
+    width: min(1180px, calc(100% - 40px));
+  }
+}
+
 @media (max-width: 768px) {
   .section-padding {
-    padding: 70px 0;
+    padding: 56px 0;
   }
 }
 

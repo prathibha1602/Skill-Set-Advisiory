@@ -27,7 +27,7 @@ const steps = [
 
 export default function Process() {
   return (
-    <section id="process" className="section-padding bg-[#173f35]">
+    <section id="how-it-works" className="section-padding bg-[#173f35]">
       <div className="container-custom">
 
         <div className="max-w-2xl">
@@ -35,18 +35,18 @@ export default function Process() {
             Simple Process
           </span>
 
-          <h2 className="mt-4 text-4xl font-semibold tracking-[-0.03em] text-white sm:text-5xl">
+          <h2 className="mt-4 text-3xl font-semibold tracking-[-0.03em] text-white sm:text-4xl lg:text-5xl">
             From request to completion,
             <br />
             without the confusion.
           </h2>
         </div>
 
-        <div className="mt-16 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:mt-16 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((step) => (
             <div
               key={step.number}
-              className="rounded-3xl border border-white/10 bg-white/5 p-7"
+              className="rounded-3xl border border-white/10 bg-white/5 p-5 sm:p-7"
             >
               <span className="text-4xl font-semibold text-[#c9a45c]">
                 {step.number}

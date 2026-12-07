@@ -29,18 +29,18 @@ export default function Testimonials() {
             Client Stories
           </span>
 
-          <h2 className="mt-4 text-4xl font-semibold text-[#173f35] sm:text-5xl">
+          <h2 className="mt-4 text-3xl font-semibold text-[#173f35] sm:text-4xl lg:text-5xl">
             Trusted by people
             <br />
             building something meaningful.
           </h2>
         </div>
 
-        <div className="mt-14 grid gap-5 md:grid-cols-3">
+        <div className="mt-10 grid gap-4 md:mt-14 md:grid-cols-3 md:gap-5">
           {testimonials.map((testimonial) => (
             <div
               key={testimonial.name}
-              className="rounded-3xl border border-[#ddd8ce] bg-[#f8f5ef] p-7"
+              className="rounded-3xl border border-[#ddd8ce] bg-[#f8f5ef] p-5 sm:p-7"
             >
               <div className="text-xl tracking-widest text-[#c9a45c]">
                 ★★★★★

@@ -1,9 +1,9 @@
 export default function Footer() {
   return (
     <footer id="contact" className="bg-[#102f28] text-white">
-      <div className="container-custom py-16">
+      <div className="container-custom py-12 sm:py-16">
 
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-9 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
 
           <div className="lg:col-span-2">
             <div className="text-xl font-bold tracking-wide">
