@@ -28,7 +28,7 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-16 md:gap-5 lg:grid-cols-3">
           {featuredServices.map((service) => (
             <ServiceCard
               key={service.slug}

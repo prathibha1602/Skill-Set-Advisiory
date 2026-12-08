@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="absolute -left-32 bottom-0 h-96 w-96 rounded-full bg-[#6f8f83]/10 blur-3xl" />
 
       <div className="container-custom relative">
-        <div className="grid min-h-0 items-center gap-12 py-14 sm:py-16 lg:min-h-[min(680px,calc(100vh-100px))] lg:grid-cols-[1.05fr_.95fr] lg:gap-12 lg:py-8">
+        <div className="grid min-h-0 items-center gap-12 pt-8 pb-14 sm:pt-8 sm:pb-16 md:py-16 lg:min-h-[min(680px,calc(100vh-100px))] lg:grid-cols-[1.05fr_.95fr] lg:gap-12 lg:py-8">
           
           {/* Left */}
           <div>
@@ -77,7 +77,7 @@ export default function Hero() {
           </div>
 
           {/* Right visual */}
-          <div className="relative mx-auto w-full max-w-[500px]">
+          <div className="relative mx-auto hidden w-full max-w-[500px] md:block">
             
             <div className="relative overflow-hidden rounded-3xl bg-[#173f35] p-4 shadow-2xl shadow-[#173f35]/20 sm:rounded-[36px] sm:p-6 lg:p-5">
               

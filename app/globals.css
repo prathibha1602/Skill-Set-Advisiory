@@ -62,3 +62,30 @@ a {
 .text-balance {
   text-wrap: balance;
 }
+
+.reviews-marquee-track {
+  animation: reviews-marquee 72s linear infinite;
+}
+
+@keyframes reviews-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (hover: hover) {
+  .reviews-marquee:hover .reviews-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+.reviews-marquee:active .reviews-marquee-track,
+.reviews-marquee:focus-within .reviews-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews-marquee-track {
+    animation: none;
+  }
+}
